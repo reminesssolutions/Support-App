@@ -1,4 +1,4 @@
-"use client";
+"use client";e
 
 import CodeViewer from "@/components/code-viewer";
 import { useScrollTo } from "@/hooks/use-scroll-to";
