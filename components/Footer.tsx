@@ -39,7 +39,7 @@ export default function Footer() {
           </svg>
         </Link>
         <Link
-          href="https://github.com/osanseviero/geminicoder"
+          href="https://github.com/osanseviero/GemCoder"
           className="group"
           aria-label="TaxPal on GitHub"
           target="_blank"
