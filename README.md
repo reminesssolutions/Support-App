@@ -1,5 +1,5 @@
 ---
-title: Gemini Coder
+title: InstantCoder
 emoji: 🦀
 colorFrom: yellow
 colorTo: green
