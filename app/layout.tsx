@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
 
-let title = "GemCoder – AI Code Generator";
+let title = "InstantCoder – AI Code Generator";
 let description = "Generate your next app with Gemini";
 let url = "https://llamacoder.io/";
 let ogimage = "https://www.gstatic.com/lamda/images/gemini_sparkle_v002_d4735304ff6292a690345.svg";
-let sitename = "geminicoder.io";
+let sitename = "instantcoder.io";
 
 export const metadata: Metadata = {
   metadataBase: new URL(url),
