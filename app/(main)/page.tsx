@@ -22,16 +22,16 @@ export default function Home() {
   let [prompt, setPrompt] = useState("");
   let models = [
     {
-      label: "gemini-2.0-flash-exp",
-      value: "gemini-2.0-flash-exp",
+      label: "gemini-2.5-pro-exp-03-25",
+      value: "gemini-2.5-pro-exp-03-25",
+    },
+    {
+      label: "gemini-2.0-flash",
+      value: "gemini-2.0-flash",
     },
     {
       label: "gemini-1.5-pro",
       value: "gemini-1.5-pro",
-    },
-    {
-      label: "gemini-1.5-flash",
-      value: "gemini-1.5-flash",
     }
   ];
   let [model, setModel] = useState(models[0].value);
